@@ -41,7 +41,7 @@ func (da *DynamicArray) isValidIdx(idx int) bool {
 }
 
 func (da *DynamicArray) Pushback(n int) {
-	// no accounting of the verflow case
+	// no accounting of the overflow case
 	if len(da.array) <= da.length {
 		da.resize()
 	}
